@@ -7,7 +7,7 @@ Arquivo do **ZecTrivia**, o quiz semanal sobre Zcash da comunidade **Zcash Brasi
 ```
 edicoes/
 └── season-3/
-    └── 2026-12-09/
+    └── 2026-12-10/
         ├── zectrivia.md     ← perguntas no formato oficial do bot
         └── zectrivia.png    ← arte da edição (adicionada após a atividade)
 imagens/
