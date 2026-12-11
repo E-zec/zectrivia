@@ -5,22 +5,18 @@ Arquivo do **ZecTrivia**, o quiz semanal sobre Zcash da comunidade **Zcash Brasi
 ## Estrutura
 
 ```
-edicoes/
-└── season-3/
-    └── 2026-12-10/
-        ├── zectrivia.md     ← perguntas no formato oficial do bot
-        └── zectrivia.png    ← arte da edição (adicionada após a atividade)
 imagens/
 └── 2026/
     ├── 02-fevereiro/
     ├── 03-marco/
     ├── ...
-    └── 11-novembro/
+    ├── 11-novembro/
+    └── 12-dezembro/
+        ├── zectrivia 10.12.md    ← perguntas no formato oficial do bot
+        └── zectrivia 10.12.png   ← foto da atividade
 ```
 
-Em `edicoes/`, cada edição tem a sua pasta com data (`AAAA-MM-DD`), com o markdown das perguntas e a arte da edição juntos. Antes de montar um novo ZecTrivia, consulte as edições anteriores para não repetir perguntas.
-
-Em `imagens/`, cada pasta reúne as artes do mês. Quando o nome tem data (ex.: `zectrivia 27.08.png`), ela indica o dia da edição.
+Em `imagens/`, cada pasta reúne as artes do mês. Quando o nome tem data (ex.: `zectrivia 27.08.png`), ela indica o dia da edição. Quando houver o markdown das perguntas, ele fica ao lado da foto com o mesmo nome (`.md`). Antes de montar um novo ZecTrivia, consulte esses arquivos para não repetir perguntas.
 
 ---
 Zcash Brasil · [x.com/zcashbrazil](https://x.com/zcashbrazil)
